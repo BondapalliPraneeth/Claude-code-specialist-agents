@@ -1,0 +1,59 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+secrets.*
+
+# Personal documents
+/private/
+candidate-profile.md
+job-applications*.csv
+!examples/job-applications.example.csv
+resume*.pdf
+resume*.docx
+Resume*.pdf
+Resume*.docx
+
+# Toolkit backups and install records
+claude-toolkit-backups/
+/backups/
+.specialist-toolkit-manifest.json
+
+# Local Claude Code settings
+.claude/settings.local.json
+.claude.json
+CLAUDE.local.md
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environments, dependencies and caches
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

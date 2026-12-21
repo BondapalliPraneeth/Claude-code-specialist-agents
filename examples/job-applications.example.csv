@@ -1,0 +1,3 @@
+id,company,role,url,source,date_found,deadline,eligibility,resume_version,status,date_applied,follow_up_date,contact,notes
+JOB-001,Example Company (fictional),Python Backend Developer,https://example.com/jobs/1,Company website,2026-01-05,2026-01-20,eligible,resume-example-python-2026-01.md,preparing,,,,"Sample row, delete it before use"
+JOB-002,Sample Racing (fictional),Data Engineering Intern,https://example.com/jobs/2,Company website,2026-01-06,,unclear,,saved,,,,"Sample row. Student status to be confirmed"
