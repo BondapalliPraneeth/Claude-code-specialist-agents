@@ -49,5 +49,5 @@ All four scripts start with the same block of helper functions, so each one work
 - `-WhatIf` previews every operation.
 - Different files are not replaced by default, and are backed up before any replacement.
 - Paths that leave the destination, and links, are refused.
-- Copies are checked by hash. CRLF and LF differences are ignored.
+- Copies are checked by hash. Line endings are normalised to LF first (CRLF and lone CR become LF), so hashes match across Windows, macOS and Linux.
 - Nothing is ever deleted.

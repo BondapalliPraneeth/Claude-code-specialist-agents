@@ -85,10 +85,11 @@ function Test-HasLink {
 }
 
 function Get-ContentHash {
-    # SHA-256 that ignores CRLF and LF differences, which Git can introduce between computers.
+    # SHA-256 of the text with CRLF and lone CR line endings normalised to LF, so the same file
+    # hashes the same on Windows, macOS and Linux whatever line endings Git or an editor wrote.
     param([string]$Path)
     $latin1 = [System.Text.Encoding]::GetEncoding(28591)
-    $text = $latin1.GetString([System.IO.File]::ReadAllBytes($Path)).Replace("`r`n", "`n")
+    $text = $latin1.GetString([System.IO.File]::ReadAllBytes($Path)).Replace("`r`n", "`n").Replace("`r", "`n")
     $sha = [System.Security.Cryptography.SHA256]::Create()
     try { return ([System.BitConverter]::ToString($sha.ComputeHash($latin1.GetBytes($text)))).Replace('-', '') }
     finally { $sha.Dispose() }
